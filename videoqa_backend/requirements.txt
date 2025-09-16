@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+yt-dlp
+assemblyai
+langchain
+langchain-community
+chromadb
+together
+sentence-transformers
